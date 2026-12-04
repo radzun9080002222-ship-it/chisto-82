@@ -1,0 +1,26 @@
+{
+  "city": "Симферополь",
+  "cityForms": {
+    "name": "Симферополь",
+    "prepositional": "Симферополе",
+    "genitive": "Симферополя"
+  },
+  "region": "Крым",
+  "domain": "chisto-82.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114886656,
+  "webmasterVerification": "d1b18617a1b7bb6d",
+  "heroPath": "images/hero-chisto-82.webp",
+  "ogPath": "images/og-chisto-82.jpg",
+  "heroLandmark": "часовую башню железнодорожного вокзала"
+}
